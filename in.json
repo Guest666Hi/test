@@ -1,0 +1,11 @@
+{
+  "default": "holy",
+  "versions": [
+    {
+      "id": "holy",
+      "name": "Интерфейс не загружен",
+      "script": "https://raw.githubusercontent.com/Guest666Hi/interactive/main/holy.js",
+      "description": "Интерактивный интерфейс RescandellOS"
+    }
+  ]
+}
